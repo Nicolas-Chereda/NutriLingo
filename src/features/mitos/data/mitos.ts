@@ -1,6 +1,6 @@
-import { type Mito } from "../types/Mito";
+import { type Mito } from "../types/mito";
 
-export const Mitos: Mito[] = [
+export const mitos: Mito[] = [
     {
         id: 1,
         afirmacao: "Carboidratos engordam e devem ser cortados",
