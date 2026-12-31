@@ -5,5 +5,6 @@ export type Mito = {
     explicacao: string; 
     taticaUsada: string;
     fonte: string;
+    url: string;
     dataRevisao: string;
 }
